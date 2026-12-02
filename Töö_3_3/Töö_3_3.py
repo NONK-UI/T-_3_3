@@ -60,4 +60,4 @@ else:
     print()
     print("Teoreem on tõestatud")
     print("Samme:", k)
-    print("Suurim arv jagas:", max_arv)
+    print("Suurim arv jadas:", max_arv)
